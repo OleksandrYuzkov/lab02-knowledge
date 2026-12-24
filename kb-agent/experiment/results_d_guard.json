@@ -1,0 +1,52 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "rows": [
+    {
+      "type": "D",
+      "mode": "agent",
+      "query": "Яку модель розпізнавання мовлення використовує проєкт для отримання транскриптів?",
+      "answer": "У наявних нотатках немає інформації про те, яку конкретно модель розпізнавання мовлення використовує проєкт для отримання транскриптів.",
+      "llm_calls": 5,
+      "embedding_calls": 2,
+      "seconds": 18.62,
+      "citations": {
+        "cited": 0,
+        "valid": 0,
+        "invalid": [],
+        "grounded": false
+      },
+      "trace": [
+        {
+          "action": "search_knowledge",
+          "arguments": {
+            "query": "розпізнавання мовлення транскрипт модель"
+          }
+        },
+        {
+          "action": "search_knowledge",
+          "arguments": {
+            "query": "розпізнавання мовлення транскрипт модель"
+          }
+        },
+        {
+          "action": "search_knowledge",
+          "arguments": {
+            "query": "Whisper STT транскрипція мовлення"
+          }
+        },
+        {
+          "action": "search_knowledge",
+          "arguments": {
+            "query": "Whisper STT транскрипція мовлення"
+          }
+        },
+        {
+          "action": "finish",
+          "arguments": {
+            "answer": "У наявних нотатках немає інформації про те, яку конкретно модель розпізнавання мовлення використовує проєкт для отримання транскриптів."
+          }
+        }
+      ]
+    }
+  ]
+}
